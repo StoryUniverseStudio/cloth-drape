@@ -1,0 +1,37 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.6.0/asset.schema.json",
+  "schema": 1,
+  "name": "cloth-drape",
+  "title": "Cloth drape",
+  "description": "A Blender effect that hangs or lays a flat sheet of cloth in a shape from a cloth simulation.",
+  "version": "1.0.0",
+  "type": "effect",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/cloth-drape",
+  "tags": ["blanket", "canvas", "cloth", "drape", "effect", "folds", "tent"],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {"tested": "5.3"},
+  "interface": {
+    "offers": [
+      {
+        "name": "Cloth drape",
+        "kind": "node_group",
+        "file": "Cloth drape.blend",
+        "settings": [
+          {
+            "name": "Resting shape",
+            "type": "choice",
+            "default": "Laid out",
+            "choices": ["Over a ridge", "Laid out", "Own shape"],
+            "description": "How the cloth lies. Over a ridge is for a sheet of 3.1 x 3.05 m, and Laid out for one of 1.37 x 1.83 m"
+          },
+          {
+            "name": "Own shape",
+            "type": "object",
+            "description": "With Own shape: a mesh of the sheet as it lies, with the flat place of each point stored as an attribute called flat"
+          }
+        ]
+      }
+    ]
+  }
+}
